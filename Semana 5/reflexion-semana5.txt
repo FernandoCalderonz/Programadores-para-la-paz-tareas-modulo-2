@@ -1,0 +1,11 @@
+Las APIs pueden ayudar mucho a las comunidades porque permiten compartir información de
+forma rápida y organizada entre diferentes aplicaciones o sistemas. Por ejemplo, una
+comunidad podría enviar reportes sobre daños en calles, problemas de agua o alertas de
+seguridad desde una aplicación móvil. la API recibe esa información y la guarda para que
+otras personas o administradores puedan verla fácilmente. También permite que los datos
+estén ordenados y disponibles en tiempo real, además, las APIs ayudan a evitar desorden
+o pérdida de información, porque cada reporte llega con una estructura definida. Esto
+mejora la comunicación y facilita que las personas participen más en las decisiones o
+actividades de la comunidad. En una comunidad organizada, tener información clara y
+accesible ayuda a responder másrápido a los problema y fortalece la colaboración entre las
+personas.
